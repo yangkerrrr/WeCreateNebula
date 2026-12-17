@@ -1,0 +1,13 @@
+name = "Create: WaterWheel bearing"
+filename = "waterwheelbearing-2.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b908d9fe3f9605482aff81966843d1e979bb7efa"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7725191
+project-id = 1420394

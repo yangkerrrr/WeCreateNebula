@@ -1,0 +1,13 @@
+name = "We Create Core"
+filename = "we_create_core-1.0.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "31da3fe95f979931c2f24b92e9a10d258d67dd7f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7950564
+project-id = 1518822

@@ -1,0 +1,26 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "minecraft:item/carrot_on_a_stick"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 9510001
+      },
+      "model": "tutorial/custom_zeus"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9510002
+      },
+      "model": "tutorial/custom_hammer"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 9510003
+      },
+      "model": "tutorial/custom_zrident"
+    }
+  ]
+}

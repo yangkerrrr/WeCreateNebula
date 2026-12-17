@@ -1,0 +1,18 @@
+{
+  "enableSkin": true,
+  "enableCape": true,
+  "enableAnimation": true,
+  "loadlist": [
+    {
+      "name": "wcsmp-yingid-cosmetics",
+      "type": "api",
+      "priority": 100,
+      "url": "http://168.119.83.90:25598/api/v1/cosmetics/players/{uuid}",
+      "format": "json",
+      "json": {
+        "skin": "skin.url",
+        "cape": "cape.url"
+      }
+    }
+  ]
+}

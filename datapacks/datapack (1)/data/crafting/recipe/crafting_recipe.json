@@ -1,0 +1,29 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "nNn",
+        "cEc",
+        "I I"
+    ],
+    "key": {
+        "n": {
+            "item": "minecraft:netherite_ingot"
+        },
+        "N": {
+            "item": "minecraft:netherite_block"
+        },
+        "c": {
+            "item": "create:brass_ingot"
+        },
+        "E": {
+            "item": "minecraft:elytra"
+        },
+        "I": {
+            "item": "minecraft:echo_shard"
+        }
+    },
+    "result": {
+        "id": "create_jetpack:netherite_jetpack",
+        "count": 1
+    }
+}

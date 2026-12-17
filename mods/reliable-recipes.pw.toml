@@ -1,0 +1,13 @@
+name = "Reliable Recipes"
+filename = "reliable_recipes-neoforge-1.21.1-1.6.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6b8541961ca9e55b0b9991c25e07a6f8031c0698"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7761028
+project-id = 1414959

@@ -1,0 +1,13 @@
+name = "Create: Garnished"
+filename = "garnished-2.1.9+1.21.1-neoforged.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "25222c9b40c2c3a5d3c73c08f92c4e292903f2fe"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7644451
+project-id = 923277

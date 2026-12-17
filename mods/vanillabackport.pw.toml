@@ -1,0 +1,13 @@
+name = "Vanilla Backport"
+filename = "vanillabackport-neoforge-1.21.1-1.1.4.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a2f9e40717ec9a64540e2c1c27ea4b46bd20b1e9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6676325
+project-id = 417430
