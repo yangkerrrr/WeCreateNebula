@@ -2909,3 +2909,8 @@ hash = "e0f14a99a6a9e502ddb3d0df2cc5c72e855be6374d36acfeca8e317a1b506658"
 file = "mods/skinsandcapes.pw.toml"
 hash = "6633b219ce1001d396227d3a9346d84dccce1b7240998e70a3e22178a0977138"
 metafile = true
+
+[[files]]
+file = "mods/fancy-entity-renderer.pw.toml"
+hash = "caf827968238a015dbf96f2ec7aa845b1f55dfd47b65580eed245fcc0d262457"
+metafile = true
